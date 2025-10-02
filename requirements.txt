@@ -1,0 +1,13 @@
+langgraph
+streamlit==1.38.0
+langchain==0.3.27
+langchain-community==0.3.29
+langchain-core==0.3.76
+langchain-google-genai==2.1.10
+google-ai-generativelanguage==0.6.18
+google-api-core==2.25.1
+google-auth==2.40.3
+googleapis-common-protos==1.70.0
+python-dotenv==1.1.1
+python-docx
+pypdf
